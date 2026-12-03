@@ -1,0 +1,19 @@
+{
+  "name": "outreachgenie-list-audit",
+  "displayName": "OutreachGenie List Audit",
+  "version": "0.1.0",
+  "description": "Audit selected saved prospect lists against a saved outreach flow for missing template values, text limits and incomplete collection, using authorized workspace records and an offline helper.",
+  "author": {
+    "name": "OutreachGenie",
+    "url": "https://www.outreachgenie.ai"
+  },
+  "homepage": "https://www.outreachgenie.ai/linkedin-mcp?utm_source=claude&utm_medium=mcp_platform&utm_campaign=mcp_distribution",
+  "repository": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
+  "license": "MIT",
+  "keywords": ["outreachgenie", "crm", "prospects", "audit", "oauth"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/tree/main/plugins/outreachgenie-list-audit#readme",
+  "supportUrl": "https://www.outreachgenie.ai/contact",
+  "privacyPolicyUrl": "https://www.outreachgenie.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.outreachgenie.ai/terms"
+}

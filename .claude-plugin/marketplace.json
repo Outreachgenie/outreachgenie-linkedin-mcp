@@ -1,0 +1,14 @@
+{
+  "name": "outreachgenie",
+  "description": "OutreachGenie workflow plugins and setup documentation.",
+  "owner": {
+    "name": "OutreachGenie"
+  },
+  "plugins": [
+    {
+      "name": "outreachgenie-list-audit",
+      "source": "./plugins/outreachgenie-list-audit",
+      "description": "Audit selected saved prospect lists and outreach flows using existing workspace records and an offline helper."
+    }
+  ]
+}

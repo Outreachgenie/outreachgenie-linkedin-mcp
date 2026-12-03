@@ -20,6 +20,11 @@ Authenticated Kiro execution remains unverified.
 
 ## Free saved-list audit skill
 
+A [native Claude/Cowork plugin bundle](docs/claude-plugin.md) now packages this
+skill with the hosted MCP connector reference. It is available from this
+repository's publisher marketplace; Anthropic directory approval and
+authenticated Claude/Cowork execution remain unverified.
+
 [OutreachGenie list audit](skills/outreachgenie-list-audit/SKILL.md) checks saved prospect lists against a saved outreach flow. It finds missing personalization values, list metadata gaps, overlong invitation notes/messages and incomplete membership captures. It reads existing data and produces local JSON/Markdown findings; it does not create or activate a campaign.
 
 Install the skill for Codex in your project with the tested [Skills CLI](https://skills.sh/docs/cli) version:
