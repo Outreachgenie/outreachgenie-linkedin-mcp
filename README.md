@@ -85,6 +85,39 @@ url = "https://api.outreachgenie.ai/mcp"
 bearer_token_env_var = "LINKEDIN_CRM_API_KEY"
 ```
 
+### Gemini CLI extension — read access
+
+Install the official extension from this public repository:
+
+```bash
+gemini extensions install https://github.com/Outreachgenie/outreachgenie-linkedin-mcp
+```
+
+Review the extension configuration when Gemini CLI asks to install it. In a
+Gemini CLI session, run `/mcp auth outreachgenie` if authorization is needed.
+Sign in to OutreachGenie, choose a workspace and grant `crm.read`; the extension
+also requests `offline_access` for token refresh. It allows only saved-list,
+prospect lookup, workspace and flow reads. It does not expose write or activation
+tools. You can revoke the connection in OutreachGenie's workspace settings.
+
+The extension uses Streamable HTTP with OAuth discovery and dynamic client
+registration. A local browser must be able to complete the loopback callback.
+The manifest was checked against the current Gemini CLI configuration interface
+and OutreachGenie's public OAuth discovery. An authenticated Gemini CLI workflow
+has not yet been verified; report connection failures through
+[OutreachGenie support](https://www.outreachgenie.ai/contact).
+
+[Gemini CLI extension installation and release documentation](https://geminicli.com/docs/extensions/)
+describes installation, updates and removal. This is a Gemini CLI integration;
+it does not imply availability in the consumer Gemini app.
+
+## Directory and health information
+
+The existing [Glama connector listing](https://glama.ai/mcp/connectors/ai.outreachgenie/workspace)
+links to the same OAuth-protected endpoint. Its health monitor requires a
+separate authenticated test profile; an unauthenticated 401 alone is expected
+and does not establish successful account linking or tool execution.
+
 ## Available tools
 
 The table below gives examples. Ask the connected client for its current tool inventory and granted scopes; available tools can change. Saved-list audits additionally use `get_workspace_context`, `get_prospect_list` and `list_prospects_in_list`, all within `crm.read`.

@@ -1,0 +1,25 @@
+{
+  "name": "outreachgenie",
+  "version": "0.1.0",
+  "description": "Read saved OutreachGenie prospect lists, workspace context and outreach flows through the official OAuth-secured MCP server.",
+  "mcpServers": {
+    "outreachgenie": {
+      "httpUrl": "https://api.outreachgenie.ai/mcp",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["crm.read", "offline_access"]
+      },
+      "includeTools": [
+        "verify_runtime_auth",
+        "get_workspace_context",
+        "list_prospect_lists",
+        "get_prospect_list",
+        "list_prospects_in_list",
+        "lookup_prospect_by_linkedin_url",
+        "list_flows",
+        "get_flow",
+        "list_flow_template_fields"
+      ]
+    }
+  }
+}
