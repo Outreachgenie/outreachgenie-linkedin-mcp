@@ -98,6 +98,13 @@ url = "https://api.outreachgenie.ai/mcp"
 bearer_token_env_var = "LINKEDIN_CRM_API_KEY"
 ```
 
+### Qwen Code — Gemini extension installation
+
+Qwen documents installing Gemini CLI extensions from this repository. See the
+[Qwen Code setup guide](docs/qwen-code.md) for project installation, OAuth
+review, callback requirements and a saved-list prompt. Authenticated Qwen
+execution and marketplace inclusion remain unverified.
+
 ### Gemini CLI extension — read access
 
 Gemini CLI requires supported enterprise or paid API access. Google moved consumer
