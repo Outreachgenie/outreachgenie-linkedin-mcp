@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "workspace": {
+      "serverUrl": "https://api.outreachgenie.ai/mcp",
+      "enabledTools": [
+        "verify_runtime_auth",
+        "get_workspace_context",
+        "list_prospect_lists",
+        "get_prospect_list",
+        "list_prospects_in_list",
+        "lookup_prospect_by_linkedin_url",
+        "list_flows",
+        "get_flow",
+        "list_flow_template_fields"
+      ]
+    }
+  }
+}

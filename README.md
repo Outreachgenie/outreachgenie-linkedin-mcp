@@ -100,6 +100,10 @@ bearer_token_env_var = "LINKEDIN_CRM_API_KEY"
 
 ### Gemini CLI extension — read access
 
+Gemini CLI requires supported enterprise or paid API access. Google moved consumer
+users to Antigravity CLI in June 2026; see the [official transition notice](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
+
+
 Install the official extension from this public repository:
 
 ```bash
@@ -196,3 +200,9 @@ OutreachGenie is independent and not affiliated with LinkedIn.
 
 Documentation and the audit skill in this repository are MIT licensed. The hosted service is
 governed by the [OutreachGenie terms](https://www.outreachgenie.ai/terms).
+
+### Google Antigravity App, CLI and IDE
+
+Native plugin configuration and a fixed read-tool allowlist are included. See
+[the setup and permission limits](docs/antigravity.md). Custom installation does
+not establish partner Marketplace approval or authenticated compatibility.

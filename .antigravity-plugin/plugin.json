@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "outreachgenie",
+  "displayName": "OutreachGenie",
+  "version": "0.1.0",
+  "description": "Review saved prospects, prospect lists and outreach flows in an authorized OutreachGenie workspace, with a fixed allowlist of read tools.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "Verify the connected workspace and list my saved prospect lists.",
+    "Summarize a saved prospect list using only authorized workspace data.",
+    "Review a saved outreach flow without changing or starting a campaign."
+  ],
+  "author": {
+    "name": "OutreachGenie",
+    "url": "https://www.outreachgenie.ai"
+  },
+  "homepage": "https://www.outreachgenie.ai/linkedin-mcp?utm_source=antigravity&utm_medium=mcp_platform&utm_campaign=mcp_distribution",
+  "repository": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
+  "license": "MIT",
+  "keywords": [
+    "outreachgenie",
+    "crm",
+    "sales",
+    "prospects",
+    "oauth"
+  ]
+}
