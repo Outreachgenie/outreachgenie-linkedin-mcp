@@ -105,6 +105,14 @@ url = "https://api.outreachgenie.ai/mcp"
 bearer_token_env_var = "LINKEDIN_CRM_API_KEY"
 ```
 
+### Kimi Work — personal plugin import
+
+Kimi documents importing this repository's root `server.json` through Plugin
+Builder, then installing the converted plugin from **Plugins → Personal**. See
+the [Kimi Work setup guide](docs/kimi-work.md) for OAuth review and a saved-list
+connection check. Authenticated Kimi Work execution remains unverified; personal
+installation does not establish official marketplace approval.
+
 ### Qwen Code — Gemini extension installation
 
 Qwen documents installing Gemini CLI extensions from this repository. See the
