@@ -77,7 +77,20 @@ claude mcp add --transport http linkedin-crm \
   --header "Authorization: Bearer $LINKEDIN_CRM_API_KEY"
 ```
 
-### Codex
+### Codex — OAuth
+
+Prefer a scoped OAuth connection:
+
+```bash
+codex mcp add outreachgenie --url https://api.outreachgenie.ai/mcp
+codex mcp login outreachgenie --scopes crm.read,offline_access
+```
+
+Choose the intended workspace during browser authorization. These arguments were
+checked with the installed Codex CLI help on 2026-12-03; a complete authenticated
+hosted workflow remains unverified. Revoke the connection in OutreachGenie when
+it is no longer needed. The following legacy key configuration can grant broader
+access; use it only when OAuth is unavailable:
 
 ```toml
 [mcp_servers.linkedin-crm]
@@ -110,6 +123,32 @@ has not yet been verified; report connection failures through
 [Gemini CLI extension installation and release documentation](https://geminicli.com/docs/extensions/)
 describes installation, updates and removal. This is a Gemini CLI integration;
 it does not imply availability in the consumer Gemini app.
+
+### Cline — remote OAuth
+
+In Cline, open MCP Servers → Remote Servers, enter the hosted endpoint above and
+choose **Streamable HTTP**. Use the OAuth authorization flow to select a workspace
+and read scope, then verify the workspace and inspect a saved list. CLI users can
+use the `cline mcp` wizard and its Authorize OAuth option. Keep tool approvals
+enabled. See [Cline's current MCP documentation](https://docs.cline.bot/mcp/mcp-overview).
+
+[Our Cline Marketplace submission](https://github.com/cline/marketplace/pull/613)
+is awaiting review; it is not an approved listing or a verified authenticated
+Cline flow.
+
+### VS Code / GitHub Copilot — custom connection
+
+With Copilot selected, run **MCP: Add Server** from the Command Palette. Choose
+HTTP, enter the endpoint above and give it a unique server name. Select the
+personal or workspace configuration destination offered by your harness. Follow
+the browser OAuth flow and review workspace/scopes before granting access.
+
+Ask for a saved-list review and expand the actual tool result to confirm the
+workspace. An AI answer without a tool call does not verify installation.
+[Microsoft's setup guide](https://code.visualstudio.com/docs/agent-customization/mcp-servers)
+describes current harness and organization restrictions. Authenticated Copilot
+execution remains unverified. Custom setup does not establish inclusion in the
+curated GitHub MCP Registry.
 
 ## Directory and health information
 
