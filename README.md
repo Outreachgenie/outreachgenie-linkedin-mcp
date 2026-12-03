@@ -11,6 +11,13 @@ https://api.outreachgenie.ai/mcp
 
 **[Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OutreachGenie&connectorUrl=https%3A%2F%2Fapi.outreachgenie.ai%2Fmcp)** · [Website](https://www.outreachgenie.ai/linkedin-mcp) · [Developer docs](https://www.outreachgenie.ai/developers)
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=outreachgenie&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.outreachgenie.ai%2Fmcp%22%2C%22oauthScopes%22%3A%5B%22crm.read%22%2C%22offline_access%22%5D%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+The Kiro link configures a remote OAuth connection for Kiro IDE/CLI with
+`crm.read`, `offline_access` and no automatic tool approvals. Review the
+[Kiro setup guide and client limitations](docs/kiro.md) before connecting.
+Authenticated Kiro execution remains unverified.
+
 ## Free saved-list audit skill
 
 [OutreachGenie list audit](skills/outreachgenie-list-audit/SKILL.md) checks saved prospect lists against a saved outreach flow. It finds missing personalization values, list metadata gaps, overlong invitation notes/messages and incomplete membership captures. It reads existing data and produces local JSON/Markdown findings; it does not create or activate a campaign.
@@ -104,6 +111,14 @@ Qwen documents installing Gemini CLI extensions from this repository. See the
 [Qwen Code setup guide](docs/qwen-code.md) for project installation, OAuth
 review, callback requirements and a saved-list prompt. Authenticated Qwen
 execution and marketplace inclusion remain unverified.
+
+### Kiro IDE and CLI — remote OAuth
+
+Use **Add to Kiro** above or copy the [remote configuration](docs/kiro-mcp.json)
+into the appropriate MCP settings. The [Kiro guide](docs/kiro.md) covers browser
+authorization, workspace/scope review and a read-only saved-list check.
+This setup does not establish Kiro Registry approval or authenticated
+compatibility. Kiro Web/Mobile need a separate supported connection route.
 
 ### Gemini CLI extension — read access
 
@@ -207,6 +222,15 @@ OutreachGenie is independent and not affiliated with LinkedIn.
 
 Documentation and the audit skill in this repository are MIT licensed. The hosted service is
 governed by the [OutreachGenie terms](https://www.outreachgenie.ai/terms).
+
+## Privacy and support
+
+Review the [OutreachGenie privacy policy](https://www.outreachgenie.ai/privacy-policy)
+and your AI host's data terms before connecting. The host/model provider can
+process workspace records returned by MCP. Use a fictional-data workspace for
+installation tests, and disconnect access in OutreachGenie when it is no longer
+needed. For connection issues, contact [OutreachGenie support](https://www.outreachgenie.ai/contact).
+Never include credentials or customer records in public issues.
 
 ### Google Antigravity App, CLI and IDE
 

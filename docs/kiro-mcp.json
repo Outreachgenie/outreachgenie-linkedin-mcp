@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "outreachgenie": {
+      "url": "https://api.outreachgenie.ai/mcp",
+      "oauthScopes": ["crm.read", "offline_access"],
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
