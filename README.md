@@ -114,6 +114,13 @@ url = "https://api.outreachgenie.ai/mcp"
 bearer_token_env_var = "LINKEDIN_CRM_API_KEY"
 ```
 
+### Auggie — publisher marketplace
+
+Use the [Auggie setup guide](docs/auggie.md) to add this repository's marketplace
+and inspect the instruction-only Workspace Review plugin. Auggie installation,
+OAuth, refresh and tool execution remain unverified; curated Augment registry
+inclusion has not been established.
+
 ### Kimi Work — personal plugin import
 
 Kimi documents importing this repository's root `server.json` through Plugin
