@@ -6,6 +6,11 @@
   },
   "plugins": [
     {
+      "name": "outreachgenie-workspace-review",
+      "source": "./plugins/outreachgenie-workspace-review",
+      "description": "Review selected saved prospect lists and a flow using authorized MCP reads and agent analysis; no local program is bundled."
+    },
+    {
       "name": "outreachgenie-list-audit",
       "source": "./plugins/outreachgenie-list-audit",
       "description": "Audit selected saved prospect lists and outreach flows using existing workspace records and an offline helper."

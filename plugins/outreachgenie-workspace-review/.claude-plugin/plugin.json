@@ -1,0 +1,19 @@
+{
+  "name": "outreachgenie-workspace-review",
+  "displayName": "OutreachGenie Workspace Review",
+  "version": "0.1.0",
+  "description": "Review selected saved prospect lists and an outreach flow through authorized OutreachGenie MCP reads, with agent analysis and explicit coverage limits.",
+  "author": {
+    "name": "OutreachGenie",
+    "url": "https://www.outreachgenie.ai"
+  },
+  "homepage": "https://www.outreachgenie.ai/linkedin-mcp?utm_source=claude&utm_medium=mcp_platform&utm_campaign=mcp_distribution",
+  "repository": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp",
+  "license": "MIT",
+  "keywords": ["outreachgenie", "crm", "prospects", "review", "oauth"],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Outreachgenie/outreachgenie-linkedin-mcp/tree/main/plugins/outreachgenie-workspace-review#readme",
+  "supportUrl": "https://www.outreachgenie.ai/contact",
+  "privacyPolicyUrl": "https://www.outreachgenie.ai/privacy-policy",
+  "termsOfServiceUrl": "https://www.outreachgenie.ai/terms"
+}

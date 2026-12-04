@@ -25,6 +25,10 @@ skill with the hosted MCP connector reference. It is available from this
 repository's publisher marketplace; Anthropic directory approval and
 authenticated Claude/Cowork execution remain unverified.
 
+The marketplace also offers an [instruction-only workspace review](plugins/outreachgenie-workspace-review/README.md)
+using remote MCP reads and agent analysis. It contains no local program and
+does not reproduce the separate deterministic audit helper's exact checks.
+
 [OutreachGenie list audit](skills/outreachgenie-list-audit/SKILL.md) checks saved prospect lists against a saved outreach flow. It finds missing personalization values, list metadata gaps, overlong invitation notes/messages and incomplete membership captures. It reads existing data and produces local JSON/Markdown findings; it does not create or activate a campaign.
 
 Install the skill for Codex in your project with the tested [Skills CLI](https://skills.sh/docs/cli) version:

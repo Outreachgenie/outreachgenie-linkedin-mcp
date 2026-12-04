@@ -1,5 +1,18 @@
 # OutreachGenie plugin for Claude and Cowork
 
+Two bundles are available from this repository's publisher marketplace:
+
+| Package | Workflow |
+| --- | --- |
+| [OutreachGenie Workspace Review](../plugins/outreachgenie-workspace-review/README.md) | Remote MCP reads and bounded agent analysis; no program or local file workflow. This variant was added because the directory's current check restricts bundled scripts to Verified publisher organizations. Portal acceptance and live execution remain separate checks. |
+| [OutreachGenie List Audit](../plugins/outreachgenie-list-audit/README.md) | Existing skill plus a local Python audit helper. This keeps the deterministic offline workflow available through the publisher marketplace; it currently cannot pass directory validation for an unverified publisher organization. |
+
+For the instruction-only variant, use `claude plugin install
+outreachgenie-workspace-review@outreachgenie` after adding the marketplace.
+It does not download or invoke the separate Python helper. Its conclusions rely
+on successful MCP reads and agent analysis, with stated collection limits.
+Both variants keep authenticated host execution unverified.
+
 The [native plugin bundle](../plugins/outreachgenie-list-audit/README.md) packages
 the existing saved-list audit skill and an OAuth reference to OutreachGenie's
 hosted MCP endpoint. It uses the folder format documented for Claude chat,
